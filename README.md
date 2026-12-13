@@ -168,4 +168,17 @@ If you are presenting this project in a review or interview, you can explain the
 4. **Preprocessing Pipeline (`ColumnTransformer` + `Pipeline`):** Instead of manually encoding columns and risking data leakage, we bundle `SimpleImputer(strategy="median")` for numerical vitals and `SimpleImputer(strategy="most_frequent")` + `OneHotEncoder(handle_unknown="ignore")` for categorical columns inside a scikit-learn `Pipeline`.
 5. **Model Training & Evaluation:** We split the data 80% training / 20% testing (`random_state=42`) and train both **Multiple Linear Regression** and **Decision Tree Regression** on the exact same split. We compare them using **MAE** (average error in days), **RMSE** (penalizes larger errors), and **R² Score** (proportion of variance explained).
 6. **Deployment & Persistence (`Joblib` + `Streamlit`):** Both trained pipelines are saved as `.pkl` files with `joblib` so the Streamlit web app loads them instantly for real-time validated patient predictions without retraining every time.
+7. ## 🌐 Live Demo
+
+**CareFlow Analytics – Hospital Length-of-Stay Prediction**
+
+Explore the deployed Machine Learning application here:
+
+🚀 [**Open CareFlow Analytics – Live Application**](https://hospital-stay-prediction-jcvbrmiuomjy9d3wpwm7em.streamlit.app/)
+
+> Note: This project uses a synthetic demonstration dataset for educational purposes. Predictions are not real clinical outcomes.
+
+## 💻 Source Code
+
+[View Project on GitHub](https://github.com/bhagyashreepatill/Hospital-Stay-Prediction)
 
