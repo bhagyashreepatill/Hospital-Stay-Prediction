@@ -1,0 +1,108 @@
+{
+  "trained_at_utc": "2026-12-13T06:14:43.335402+00:00",
+  "sklearn_version": "1.9.1",
+  "dataset_path": "data/synthetic_hospital_stay_data.csv",
+  "train_rows": 2400,
+  "test_rows": 600,
+  "test_size": 0.2,
+  "random_state": 42,
+  "features": [
+    "Age",
+    "Admission Type",
+    "Diagnosis Category",
+    "Heart Rate",
+    "Blood Pressure",
+    "Body Temperature",
+    "Oxygen Saturation"
+  ],
+  "numeric_features": [
+    "Age",
+    "Heart Rate",
+    "Blood Pressure",
+    "Body Temperature",
+    "Oxygen Saturation"
+  ],
+  "categorical_features": [
+    "Admission Type",
+    "Diagnosis Category"
+  ],
+  "best_model": "Decision Tree Regression",
+  "cleaning_report": {
+    "initial_rows": 3036,
+    "cleaned_rows": 3000,
+    "duplicates_removed": 36,
+    "missing_values_raw": {
+      "Age": 0,
+      "Admission Type": 46,
+      "Diagnosis Category": 0,
+      "Heart Rate": 50,
+      "Blood Pressure": 46,
+      "Body Temperature": 47,
+      "Oxygen Saturation": 47,
+      "Length of Stay": 0
+    },
+    "total_missing_raw": 236
+  },
+  "outliers": [
+    {
+      "Feature": "Age",
+      "Q1": 40.0,
+      "Q3": 65.0,
+      "IQR": 25.0,
+      "Lower Bound": 2.5,
+      "Upper Bound": 102.5,
+      "Outlier Count": 19,
+      "Outlier %": 0.63
+    },
+    {
+      "Feature": "Heart Rate",
+      "Q1": 75.0,
+      "Q3": 95.0,
+      "IQR": 20.0,
+      "Lower Bound": 45.0,
+      "Upper Bound": 125.0,
+      "Outlier Count": 11,
+      "Outlier %": 0.37
+    },
+    {
+      "Feature": "Blood Pressure",
+      "Q1": 114.0,
+      "Q3": 138.0,
+      "IQR": 24.0,
+      "Lower Bound": 78.0,
+      "Upper Bound": 174.0,
+      "Outlier Count": 21,
+      "Outlier %": 0.71
+    },
+    {
+      "Feature": "Body Temperature",
+      "Q1": 98.5,
+      "Q3": 99.9,
+      "IQR": 1.4,
+      "Lower Bound": 96.4,
+      "Upper Bound": 102.0,
+      "Outlier Count": 16,
+      "Outlier %": 0.54
+    },
+    {
+      "Feature": "Oxygen Saturation",
+      "Q1": 93.9,
+      "Q3": 97.3,
+      "IQR": 3.4,
+      "Lower Bound": 88.8,
+      "Upper Bound": 102.4,
+      "Outlier Count": 15,
+      "Outlier %": 0.51
+    },
+    {
+      "Feature": "Length of Stay",
+      "Q1": 5.9,
+      "Q3": 9.5,
+      "IQR": 3.6,
+      "Lower Bound": 0.5,
+      "Upper Bound": 14.9,
+      "Outlier Count": 61,
+      "Outlier %": 2.03
+    }
+  ]
+}
